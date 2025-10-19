@@ -42,8 +42,8 @@ Sistema de Gestão desenvolvido em Laravel para conectar profissionais e cliente
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/seu-usuario/sistema-gestao-laravel.git
-cd sistema-gestao-laravel
+git clone https://github.com/dellirios/GestaoEventos.git
+cd GestaoEventos
 ```
 
 2. **Instale as dependências do PHP**
