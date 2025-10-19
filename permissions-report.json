@@ -1,0 +1,25 @@
+{
+    "timestamp": "2025-09-15 06:13:26",
+    "status": "success",
+    "php_version": "8.4.11",
+    "server_software": "N\/A",
+    "document_root": "",
+    "current_directory": "\/home\/u462461747\/domains\/facilitaweb.com.br\/public_html",
+    "disabled_functions": [
+        "system",
+        " exec",
+        " shell_exec",
+        " passthru",
+        " mysql_list_dbs",
+        " ini_alter",
+        " dl",
+        " symlink",
+        " link",
+        " chgrp",
+        " leak",
+        " popen",
+        " apache_child_terminate",
+        " virtual",
+        " mb_send_mail"
+    ]
+}
